@@ -1,4 +1,4 @@
-# Skill check
+# Skill Check
 
 **See what every Agent Skill in your repository contains, on every pull request. Free, no keys, no account.**
 
@@ -36,9 +36,9 @@ Use `pull_request`, not `pull_request_target`: the check needs no secrets and no
 
 ## Next steps
 
-- Sign what you release with [Skill publish](https://github.com/mago-foundation/skill-publish).
+- Sign what you release with [Skill Publish](https://github.com/mago-foundation/skill-publish).
 - Run the same check locally: `npx @mago-foundation/mago-ski check SKILL_DIR`.
-- Full reference: [Skill check](https://github.com/mago-foundation/mago-ski/blob/main/docs/hosts/skill-check.md).
+- Full reference: [Skill Check](https://github.com/mago-foundation/mago-ski/blob/main/docs/hosts/skill-check.md).
 
 ## License
 
