@@ -1,0 +1,29 @@
+name: Mago SKI Skill check
+
+description: >-
+  Free check for Agent Skill repositories. Shows what each Skill's files contain (websites, scripts, shell code)
+  and, for Skills that declare their needs in an OWASP Universal Skill Format manifest, fails when the declaration
+  does not cover it. On pull requests it lists what the change adds. No keys or accounts needed.
+
+branding:
+  icon: check-square
+  color: blue
+
+inputs:
+  path:
+    description: Folder to search for Skills (folders with a SKILL.md), relative to the repository root.
+    required: false
+    default: .
+  require-manifest:
+    description: Fail Skills that do not declare their needs in an OWASP USF manifest. By default they pass and their profile is shown.
+    required: false
+    default: 'false'
+
+runs:
+  using: composite
+  steps:
+    # The check itself lives in mago-ski. `uses:` takes no expressions, so each release of this repository pins one mago-ski commit.
+    - uses: mago-foundation/mago-ski/check@12a3eed8b19b67fff4374d8c8eff552b10c85fe4 # dev, pre-0.5.0; set to the v0.5.0 commit at release
+      with:
+        path: ${{ inputs.path }}
+        require-manifest: ${{ inputs.require-manifest }}
