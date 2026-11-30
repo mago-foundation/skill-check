@@ -1,9 +1,6 @@
 name: Mago SKI Skill Check
 
-description: >-
-  Free check for Agent Skill repositories. Shows what each Skill's files contain (websites, scripts, shell code)
-  and, for Skills that declare their needs in an OWASP Universal Skill Format manifest, fails when the declaration
-  does not cover it. On pull requests it lists what the change adds. No keys or accounts needed.
+description: "Free check of what each Agent Skill's files contain, against its OWASP USF declaration. No keys or account."
 
 branding:
   icon: check-square
