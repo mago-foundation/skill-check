@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: mago-foundation/skill-check@v0.5.0
+      - uses: mago-foundation/skill-check@v0.5.1
 ```
 
 For every Skill (a folder with a `SKILL.md`), the job summary lists the websites its files name, its scripts and shell code, and the programs that code runs. These are computed from the bytes alone, never from what the Skill says about itself.
