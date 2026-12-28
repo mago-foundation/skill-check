@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: mago-foundation/skill-check@v0.5.3
+      - uses: mago-foundation/skill-check@v0.6.0
 ```
 
 For every Skill (a folder with a `SKILL.md`), the job summary lists the websites its files name, its scripts and shell code, and the programs that code runs. These are computed from the bytes alone, never from what the Skill says about itself.
@@ -32,7 +32,7 @@ The check states what the files contain. It does not say a Skill is safe.
 | `path` | `.` | Folder to search for Skills |
 | `require-manifest` | `false` | Fail Skills without a USF declaration |
 
-Use `pull_request`, not `pull_request_target`: the check needs no secrets and no write access. Linux and macOS runners.
+Use `pull_request`, not `pull_request_target`: the check needs no secrets and no write access. Runs on Linux, macOS and Windows runners. On Windows, check out with `core.autocrlf=false` (or `.gitattributes`) when signing or verifying digests.
 
 ## Next steps
 
